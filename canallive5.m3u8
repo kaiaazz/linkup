@@ -1,0 +1,4 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=27000000
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:F8:BE:49&stream=941446&extension=m3u8
