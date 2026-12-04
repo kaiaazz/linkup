@@ -1,8 +1,8 @@
 #EXTM3U
 #EXT-X-VERSION:3
 #EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=27000000
+http://185.102.171.235:80/play/live.php?mac=00:1A:79:C0:A3:35&stream=1311999&extension=m3u8
 http://line.tv4k.top:80/play/live.php?mac=00:1B:79:41:2C:8C&stream=1311999&extension=m3u8
-http://185.102.171.235:80/play/live.php?mac=00:1A:79:7A:30:6B&stream=1311999&extension=m3u8
 http://nk.team-tx.st:80/play/live.php?mac=00:1A:79:C8:7C:76&stream=30496&extension=m3u8
 http://fullhdtv.link:8080/play/live.php?mac=10:27:BE:24:80:86&stream=307143&extension=m3u8
 http://foxx4k.com:7355/live/PR2622675536427/9997222440879/272339.m3u8
