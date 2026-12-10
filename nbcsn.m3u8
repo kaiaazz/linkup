@@ -1,6 +1,7 @@
 #EXTM3U
 #EXT-X-VERSION:3
 #EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=27000000
+http://4kpro2.com:80/play/live.php?mac=00:1A:79:58:1B:0E&stream=328804&extension=m3u8
 http://iptv.jinbox.nl:80/play/live.php?mac=00:1A:79:34:F4:4F&stream=19941&extension=m3u8
 
 
