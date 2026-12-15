@@ -1,6 +1,7 @@
 #EXTM3U
 #EXT-X-VERSION:3
 #EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=26000000
+http://trabzonvip.xyz:8080/play/live.php?mac=00:1A:79:AA:DF:EA&stream=856322&extension=m3u8
 http://trabzonvip.xyz:8080/play/live.php?mac=00:1A:79:AA:DF:EA&stream=856323&extension=m3u8
 http://185.102.171.235:80/play/live.php?mac=00:1A:79:C0:A3:35&stream=1312002&extension=m3u8
 http://trxx.in:80/play/live.php?mac=00:1B:79:C1:CF:0D&stream=30493&extension=m3u8
