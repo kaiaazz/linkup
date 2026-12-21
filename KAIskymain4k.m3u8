@@ -1,6 +1,7 @@
 #EXTM3U
 #EXT-X-VERSION:3
 #EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=27000000
+http://45.139.122.149:80/play/live.php?mac=00:1A:79:7F:10:0F&stream=58059&extension=m3u8
 http://hostengine.live/live/john/franklin/309256.m3u8
 http://rpbjgudz.megavip.cc/live/9057533806/8719677144/1256710.m3u8
 http://204.52.191.254:80/play/live.php?mac=A0:BB:3E:01:B6:FF&stream=1544239&extension=m3u8
