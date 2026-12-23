@@ -1,5 +1,6 @@
 #EXTM3U
 #EXT-X-VERSION:3
 #EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=27000000
+http://plpls-lite.ch:80/play/live.php?mac=00%3A1A%3A79%3A05%3AC9%3A83&stream=1917501&extension=m3u8
 http://line.tvdsz.cc:80/play/live.php?mac=00:1B:79:4A:58:F4&stream=941443&extension=m3u8
 
